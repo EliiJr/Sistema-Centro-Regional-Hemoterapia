@@ -1,0 +1,29 @@
+{
+  "name": "hemoterapia-api",
+  "version": "1.0.0",
+  "description": "API backend - Sistema de Gestión de Hemoterapia",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "nodemon app.js",
+    "start": "node app.js",
+    "db:migrate": "psql $DATABASE_URL -f sql/001_schema.sql",
+    "db:seed": "psql $DATABASE_URL -f sql/002_seed.sql"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "node-cron": "^3.0.3",
+    "pg": "^8.11.3",
+    "resend": "^3.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
